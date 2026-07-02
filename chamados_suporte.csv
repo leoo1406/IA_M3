@@ -1,0 +1,16 @@
+tipo,modulo,ambiente,bloqueante,usuarios,frequencia,contorno,sensivel,prioridade
+bug_visual,menu,desenvolvimento,nao,1,raro,sim,nao,Baixa
+bug_visual,cadastro,homologacao,nao,3,as_vezes,sim,nao,Baixa
+melhoria,filtro,producao,nao,5,as_vezes,sim,nao,Baixa
+validacao,cadastro,producao,nao,8,frequente,sim,nao,Média
+performance,relatorio,producao,nao,18,frequente,sim,nao,Média
+bug_funcional,pedidos,producao,sim,12,as_vezes,sim,nao,Média
+erro_sistema,login,producao,sim,30,frequente,nao,nao,Alta
+erro_sistema,pagamento,producao,sim,50,frequente,nao,sim,Alta
+seguranca,usuarios,producao,nao,10,as_vezes,nao,sim,Alta
+bug_visual,relatorio,producao,nao,25,frequente,sim,nao,Média
+validacao,pagamento,producao,sim,15,frequente,nao,sim,Alta
+performance,dashboard,homologacao,nao,6,as_vezes,sim,nao,Baixa
+erro_sistema,relatorio,homologacao,sim,5,raro,sim,nao,Média
+bug_funcional,estoque,producao,nao,14,frequente,nao,nao,Média
+seguranca,login,producao,sim,20,frequente,nao,sim,Alta
